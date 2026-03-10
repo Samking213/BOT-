@@ -128,24 +128,24 @@
         "cooldownTime": 1000000
     },
     "youtube-video": {
-        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q"
     },
     "ytb-video": {
-        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q"
     },
     "play": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q",
         "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
     },
     "video": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8"
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q"
     },
     "sing": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q",
         "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
     },
     "videov2": {
-        "YOUTUBE_API": "AIzaSyDEE1-zZSRVI8lTaQOVsIAQFgL-_BJKvhk"
+        "YOUTUBE_API": "AIzaSyC-AJuFgJxxobX8CWOPFPymn-phZbnGn4Q"
     },
     "linkword": {
         "APIKEY": ""
