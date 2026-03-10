@@ -1,7 +1,7 @@
 {
     "language": "en",
     "keyActive": "",
-    "DeveloperMode": false,
+    "DeveloperMode": true,
     "autoCreateDB": true,
     "allowInbox": true,
     "autoClean": false,
@@ -67,15 +67,31 @@
     "FCAOption": {
         "forceLogin": true,
         "listenEvents": true,
-        "pauseLog": true,
-        "logLevel": "error",
-        "selfListen": false,
-        "userAgent": "Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36 OPR/84.0.4316.21"
+        "pauseLog": false,
+        "logLevel": "info",
+        "selfListen": true,
+        "online": true,
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "advancedProtection": true,
+        "autoRotateSession": true,
+        "randomUserAgent": true,
+        "cookieRefresh": true,
+        "cookieRefreshInterval": 1200000,
+        "updatePresence": true,
+        "autoMarkDelivery": true,
+        "autoMarkRead": true,
+        "mqttKeepAlive": 30,
+        "reconnectInterval": 5000,
+        "maxReconnectAttempts": 50
     },
     "version": "1.2.14",
     "help": {
-        "autoUnsend": "",
-        "delayUnsend": 60
+        "autoUnsend": false,
+        "delayUnsend": 0
+    },
+    "help2": {
+        "autoUnsend": false,
+        "delayUnsend": 0
     },
     "adminUpdate": {
         "autoUnsend": true,
@@ -86,40 +102,56 @@
         "enable": true
     },
     "rankup": {
-        "autoUnsend": "",
+        "autoUnsend": false,
         "unsendMessageAfter": 5
     },
     "work": {
         "cooldownTime": 1200000
     },
-    "youtube-video": {
-        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
-    },
-    "linkword": {
-        "APIKEY": ""
-    },
-    "ytb-video": {
-        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
-    },
-    "math": {
-        "WOLFRAM": "T8J8YV-H265UQ762K"
-    },
-    "luật bot": {
-        "autoUnsend": true,
-        "delayUnsend": 30
-    },
-    "lbot": {
-        "autoUnsend": true,
-        "delayUnsend": 30
-    },
     "work-beta": {
         "cooldownTime": 1200000
+    },
+    "job": {
+        "cooldownTime": 5000
     },
     "job-beta": {
         "cooldownTime": 5000
     },
-    "job": {
-        "cooldownTime": 5000
+    "daily": {
+        "cooldownTime": 43200000,
+        "rewardCoin": 19310000
+    },
+    "fish": {
+        "cooldownTime": 1000000
+    },
+    "cave": {
+        "cooldownTime": 1000000
+    },
+    "youtube-video": {
+        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
+    },
+    "ytb-video": {
+        "YOUTUBE_API": "AIzaSyAV1Ob0n_87tZSmCMorTGE-jHVrAvnXcIM"
+    },
+    "play": {
+        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
+        "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
+    },
+    "video": {
+        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8"
+    },
+    "sing": {
+        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
+        "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
+    },
+    "videov2": {
+        "YOUTUBE_API": "AIzaSyDEE1-zZSRVI8lTaQOVsIAQFgL-_BJKvhk"
+    },
+    "linkword": {
+        "APIKEY": ""
+    },
+    "math": {
+        "WOLFRAM": "T8J8YV-H265UQ762K"
     },
     "sauce": {
         "SAUCENAO_API": "a2430f4a078a4782540142bfad2551f3384bd20f"
@@ -133,57 +165,37 @@
     "sim": {
         "APIKEY": "Meew_Ov8SwxqVjUMUJafvxWAsdeac7YAUnr"
     },
-    "slap": {
-        "APIKEY": "Meew_Ov8SwxqVjUMUJafvxWAsdeac7YAUnr"
-    },
-    "daily": {
-        "cooldownTime": 43200000,
-        "rewardCoin": 19310000
-    },
-    "manslap": {
-        "APIKEY": "Meew_Ov8SwxqVjUMUJafvxWAsdeac7YAUnr"
-    },
-    "play": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
-        "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
-    },
-    "video": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8"
-    },
-    "testcovid": {
-        "APIKEY": "Meew_kB5wRAlpHhrAj0GhRzmmLHesvvTbXE"
-    },
-    "fish": {
-        "cooldownTime": 1000000
-    },
     "simv2": {
         "APIKEY": "mzkVip_Simsimi"
-    },
-    "cave": {
-        "cooldownTime": 1000000
     },
     "simvoice": {
         "APIKEY": "Meew_hTrAe8Ipec8EsSRsQXoMO7v0XaPgY0"
     },
-    "sing": {
-        "YOUTUBE_API": "AIzaSyBtiD442srhczDpcg8xbhinP423BeUFXB8",
-        "SOUNDCLOUD_API": "M4TSyS6eV0AcMynXkA3qQASGcOFQTWub"
+    "slap": {
+        "APIKEY": "Meew_Ov8SwxqVjUMUJafvxWAsdeac7YAUnr"
+    },
+    "manslap": {
+        "APIKEY": "Meew_Ov8SwxqVjUMUJafvxWAsdeac7YAUnr"
     },
     "slapv2": {
         "APIKEY": ""
     },
-    "videov2": {
-        "YOUTUBE_API": "AIzaSyDEE1-zZSRVI8lTaQOVsIAQFgL-_BJKvhk"
-    },
-    "help2": {
-        "autoUnsend": true,
-        "delayUnsend": 300
-    },
-    "god": {
-        "enable": true
+    "testcovid": {
+        "APIKEY": "Meew_kB5wRAlpHhrAj0GhRzmmLHesvvTbXE"
     },
     "bannerbw": {
         "APIKEY": "ntkhang"
+    },
+    "luật bot": {
+        "autoUnsend": true,
+        "delayUnsend": 30
+    },
+    "lbot": {
+        "autoUnsend": true,
+        "delayUnsend": 30
+    },
+    "god": {
+        "enable": true
     },
     "messageforrealcreator": {
         "enable": true
