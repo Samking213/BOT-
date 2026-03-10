@@ -205,7 +205,13 @@ function onBot({ models: botModel }) {
                         global.client.commands.set(module.config.name, module);
                         logger.loader(global.getText('priyansh', 'successLoadModule', module.config.name));
                     } catch (error) {
-                        logger.loader(global.getText('priyansh', 'failLoadModule', module.config.name, error), 'error');
+                        let moduleName = 'Unknown';
+                        try {
+                            if (module && module.config && module.config.name) {
+                                moduleName = module.config.name;
+                            }
+                        } catch (e) {}
+                        logger.loader(`❌ Failed to load module ${moduleName}: ${error.message || error}`, 'error');
                     };
                 }
             }(),
@@ -267,7 +273,13 @@ function onBot({ models: botModel }) {
                         global.client.events.set(event.config.name, event);
                         logger.loader(global.getText('priyansh', 'successLoadModule', event.config.name));
                     } catch (error) {
-                        logger.loader(global.getText('priyansh', 'failLoadModule', event.config.name, error), 'error');
+                        let eventName = 'Unknown';
+                        try {
+                            if (event && event.config && event.config.name) {
+                                eventName = event.config.name;
+                            }
+                        } catch (e) {}
+                        logger.loader(`❌ Failed to load event ${eventName}: ${error.message || error}`, 'error');
                     }
                 }
             }()
